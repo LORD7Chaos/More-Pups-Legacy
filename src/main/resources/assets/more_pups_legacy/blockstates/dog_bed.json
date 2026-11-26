@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "color=white": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=orange": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=magenta": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=light_blue": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=yellow": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=lime": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=pink": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=gray": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=silver": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=cyan": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=purple": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=blue": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=brown": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=green": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=red": {
+      "model": "more_pups_legacy:dog_bed"
+    },
+    "color=black": {
+      "model": "more_pups_legacy:dog_bed"
+    }
+  }
+}

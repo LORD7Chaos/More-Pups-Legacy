@@ -1,0 +1,28 @@
+{
+  "parent": "more_pups_legacy:the_lazy_brown_dog",
+  "display": {
+    "icon": {
+      "item": "more_pups_legacy:dog_bed"
+    },
+    "title": {
+      "translate": "advancements.more_pups_legacy.sweet_dreams.title"
+    },
+    "description": {
+      "translate": "advancements.more_pups_legacy.sweet_dreams.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "claimed_bed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "claimed_bed"
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "more_pups_legacy:mans_best_friend",
+  "display": {
+    "icon": {
+      "item": "more_pups_legacy:ball"
+    },
+    "title": {
+      "translate": "advancements.more_pups_legacy.very_fetching.title"
+    },
+    "description": {
+      "translate": "advancements.more_pups_legacy.very_fetching.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "crafted_ball": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "crafted_ball"
+    ]
+  ]
+}

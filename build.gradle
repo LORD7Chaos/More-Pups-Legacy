@@ -1,0 +1,31 @@
+// Standalone development build. The original template's publishing scripts were not supplied.
+import com.gtnewhorizons.retrofuturagradle.mcp.InjectTagsTask
+plugins {
+    id 'java'
+    id 'com.gtnewhorizons.retrofuturagradle' version '2.0.3'
+}
+group = root_package
+version = mod_version
+base { archivesName.set(mod_id) }
+java {
+    toolchain { languageVersion.set(JavaLanguageVersion.of(8)) }
+    withSourcesJar()
+}
+minecraft {
+    mcVersion.set('1.12.2')
+    mcpMappingChannel.set(mapping_channel)
+    mcpMappingVersion.set(mapping_version)
+    useDependencyAccessTransformers.set(true)
+    username.set(minecraft_username)
+    injectedTags.set([VERSION: mod_version, MOD_ID: mod_id, MOD_NAME: mod_name])
+}
+tasks.named('injectTags', InjectTagsTask).configure {
+    outputClassName.set("${root_package}.${mod_id}.Tags")
+}
+repositories { mavenCentral() }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+processResources {
+    def metadata = ['mod_id','mod_name','mod_version','mod_description','mod_authors','mod_credits','mod_url','mod_update_json','mod_logo_path'].collectEntries { k -> [(k): project.findProperty(k) ?: ''] }
+    inputs.properties(metadata)
+    filesMatching(['mcmod.info','pack.mcmeta']) { expand(metadata) }
+}

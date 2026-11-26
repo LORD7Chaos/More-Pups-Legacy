@@ -1,0 +1,28 @@
+{
+  "parent": "more_pups_legacy:find_your_calling",
+  "display": {
+    "icon": {
+      "item": "minecraft:experience_bottle"
+    },
+    "title": {
+      "translate": "advancements.more_pups_legacy.top_dog.title"
+    },
+    "description": {
+      "translate": "advancements.more_pups_legacy.top_dog.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "reached_level_ten": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "reached_level_ten"
+    ]
+  ]
+}

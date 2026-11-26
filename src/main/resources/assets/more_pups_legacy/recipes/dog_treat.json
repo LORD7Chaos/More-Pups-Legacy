@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BWB",
+    "WSW",
+    "BWB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:dye",
+      "data": 15
+    },
+    "W": {
+      "item": "minecraft:wheat"
+    },
+    "S": {
+      "item": "minecraft:beef"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "more_pups_legacy:dog_treat"
+  }
+}

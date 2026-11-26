@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "more_pups_legacy:item/ball",
+    "layer1": "more_pups_legacy:item/ball_overlay"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "more_pups_legacy:item/labrador_spawn_egg"
+  }
+}

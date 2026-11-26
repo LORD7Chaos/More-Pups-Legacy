@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "more_pups_legacy:dog_treat"
+    },
+    "title": {
+      "translate": "advancements.more_pups_legacy.mans_best_friend.title"
+    },
+    "description": {
+      "translate": "advancements.more_pups_legacy.mans_best_friend.description"
+    },
+    "frame": "task",
+    "background": "minecraft:textures/blocks/dirt.png",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "tamed_dog": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "tamed_dog"
+    ]
+  ]
+}

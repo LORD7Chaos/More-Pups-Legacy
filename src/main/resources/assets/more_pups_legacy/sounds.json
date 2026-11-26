@@ -1,0 +1,47 @@
+{
+  "dachshund_bark": {
+    "sounds": [
+      "more_pups_legacy:dachshund_bark"
+    ]
+  },
+  "dachshund_hurt": {
+    "sounds": [
+      "more_pups_legacy:dachshund_hurt"
+    ]
+  },
+  "dachshund_death": {
+    "sounds": [
+      "more_pups_legacy:dachshund_death"
+    ]
+  },
+  "pug_bark": {
+    "sounds": [
+      "more_pups_legacy:pug_bark"
+    ]
+  },
+  "pug_hurt": {
+    "sounds": [
+      "more_pups_legacy:pug_hurt"
+    ]
+  },
+  "pug_death": {
+    "sounds": [
+      "more_pups_legacy:pug_death"
+    ]
+  },
+  "labrador_bark": {
+    "sounds": [
+      "more_pups_legacy:labrador_bark"
+    ]
+  },
+  "labrador_hurt": {
+    "sounds": [
+      "more_pups_legacy:labrador_hurt"
+    ]
+  },
+  "labrador_death": {
+    "sounds": [
+      "more_pups_legacy:labrador_death"
+    ]
+  }
+}

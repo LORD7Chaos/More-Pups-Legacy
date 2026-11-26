@@ -1,0 +1,28 @@
+{
+  "parent": "more_pups_legacy:find_your_calling",
+  "display": {
+    "icon": {
+      "item": "minecraft:map"
+    },
+    "title": {
+      "translate": "advancements.more_pups_legacy.treasure_hunter.title"
+    },
+    "description": {
+      "translate": "advancements.more_pups_legacy.treasure_hunter.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "found_treasure": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "found_treasure"
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "more_pups_legacy:mans_best_friend",
+  "display": {
+    "icon": {
+      "item": "minecraft:bone"
+    },
+    "title": {
+      "translate": "advancements.more_pups_legacy.find_your_calling.title"
+    },
+    "description": {
+      "translate": "advancements.more_pups_legacy.find_your_calling.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "chose_class": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "chose_class"
+    ]
+  ]
+}

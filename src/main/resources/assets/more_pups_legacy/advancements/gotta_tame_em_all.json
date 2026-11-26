@@ -1,0 +1,40 @@
+{
+  "parent": "more_pups_legacy:mans_best_friend",
+  "display": {
+    "icon": {
+      "item": "minecraft:bone"
+    },
+    "title": {
+      "translate": "advancements.more_pups_legacy.gotta_tame_em_all.title"
+    },
+    "description": {
+      "translate": "advancements.more_pups_legacy.gotta_tame_em_all.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "tamed_dachshund": {
+      "trigger": "minecraft:impossible"
+    },
+    "tamed_pug": {
+      "trigger": "minecraft:impossible"
+    },
+    "tamed_labrador": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "tamed_dachshund"
+    ],
+    [
+      "tamed_pug"
+    ],
+    [
+      "tamed_labrador"
+    ]
+  ]
+}

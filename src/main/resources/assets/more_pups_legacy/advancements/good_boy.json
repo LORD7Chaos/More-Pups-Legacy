@@ -1,0 +1,28 @@
+{
+  "parent": "more_pups_legacy:very_fetching",
+  "display": {
+    "icon": {
+      "item": "more_pups_legacy:ball"
+    },
+    "title": {
+      "translate": "advancements.more_pups_legacy.good_boy.title"
+    },
+    "description": {
+      "translate": "advancements.more_pups_legacy.good_boy.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "fetched_ball": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "fetched_ball"
+    ]
+  ]
+}
